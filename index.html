@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ContactHub – CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-logo">
+      <div class="logo-mark">CH</div>
+      <h1>ContactHub</h1>
+      <p>CRM Professionnel</p>
+    </div>
+
+    <span class="nav-section-label">Menu principal</span>
+
+    <button class="nav-item active" data-page="dashboard">
+      <span class="nav-icon">📊</span>
+      Tableau de bord
+    </button>
+
+    <button class="nav-item" data-page="contacts">
+      <span class="nav-icon">👤</span>
+      Contacts
+      <span class="nav-badge">5</span>
+    </button>
+
+    <button class="nav-item" data-page="entreprises">
+      <span class="nav-icon">🏢</span>
+      Entreprises
+    </button>
+
+    <button class="nav-item" data-page="interactions">
+      <span class="nav-icon">📋</span>
+      Interactions
+    </button>
+
+    <div class="sidebar-footer">
+      <div class="user-card">
+        <div class="avatar avatar-sm" style="background:#534AB7;color:#fff;font-weight:600">CG</div>
+        <div class="user-info">
+          <p>Commercial</p>
+          <span>crm@contacthub.fr</span>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+>
+
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="topbar-title">Tableau de bord</div>
+
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input
+          class="search-input"
+          type="search"
+          placeholder="Rechercher contacts, entreprises…"
+          autocomplete="off"
+        >
+      </div>
+    </header>
+
+    <!-- Contenu de la page (injecté par JS) -->
+    <main class="page-content" id="page-content">
+      <!-- rendu dynamique -->
+    </main>
+
+  </div>
+
+  <!-- Conteneur notifications toast -->
+  <div id="toast-container"></div>
+
+  <!-- ══════════════════════════════════════════
+       SCRIPTS
+       Ordre important : data → db → app
+  ══════════════════════════════════════════ -->
+  <script src="data.js"></script>
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
